@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [M-H-Amini/PerGent](https://github.com/M-H-Amini/PerGent) on December 28, 2026, at 18:46:22 EST (23:46:22 UTC), at commit [`d29fe98`](https://github.com/M-H-Amini/PerGent/commit/d29fe985d3ad).
+>
+> **Paper:** Mohammad Hossein Amini, David Dewar, Shiva Nejati, Mehrdad Sabetzadeh. "Agentic Persona Generation with Critique-Refinement: An Industrial Evaluation". IEEE International Requirements Engineering Conference (RE 2026): 426–437.
+
 <p align="center">
   <img src="Figures/PerGent.jpg" alt="PerGent Approach Overview" width="90%"/>
 </p>
